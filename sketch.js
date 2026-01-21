@@ -24,10 +24,5 @@ function draw() {
   textSize(30)
 }
 
-function mouseReleased() {
 
-  s0.pause();
-
-  
-}
 
